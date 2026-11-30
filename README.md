@@ -22,7 +22,7 @@ Unity project with two AI practices: reinforcement learning with **Q-Learning** 
 </p>
 
 ### Q-Learning: agent that escapes from an opponent
-* Configurable learning rate, discount factor and exploration rate
+* Configurable *learning rate*, *discount factor* and *exploration rate*
 * Separate scenes for training and testing
 * Learned Q-table saved to a file and loaded in the testing scene
 * States are abstracted from the map (nearby walls and relative position of the opponent), so the agent performs well on maps it has never seen
@@ -37,4 +37,4 @@ Unity project with two AI practices: reinforcement learning with **Q-Learning** 
 ## Usage
 * Open the project in Unity
 * Q-Learning: run the training scene to generate the Q-table, then the testing scene to watch the trained agent
-* Pathfinding: open the A* scene or the Horizon scene
+* Pathfinding: simply open the A* scene or the Horizon scene
