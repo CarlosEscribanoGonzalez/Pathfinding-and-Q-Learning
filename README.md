@@ -40,4 +40,4 @@ Unity project with two AI practices: reinforcement learning with **Q-Learning** 
 * Pathfinding: simply open the A* scene or the Horizon scene
 
 ## Disclaimer
-The base project and assets were provided by the professor. I implemented the algorithms that drive the agents: A*, Horizon Search and Q-Learning.
+The base project and art assets were provided by the professor. I implemented the algorithms that drive the agents: A*, Horizon Search and Q-Learning.
