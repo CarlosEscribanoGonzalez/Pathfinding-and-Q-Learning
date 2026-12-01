@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: December 19, 2023
-* **Context:** Bachelor's Degree Project
+* **Context**: Bachelor's Degree Project
 
 ## Overview
 Unity project with two AI practices: reinforcement learning with **Q-Learning** and pathfinding with **A\*** and a **Horizon Search**.
