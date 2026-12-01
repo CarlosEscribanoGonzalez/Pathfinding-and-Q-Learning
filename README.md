@@ -38,3 +38,6 @@ Unity project with two AI practices: reinforcement learning with **Q-Learning** 
 * Open the project in Unity
 * Q-Learning: run the training scene to generate the Q-table, then the testing scene to watch the trained agent
 * Pathfinding: simply open the A* scene or the Horizon scene
+
+## Disclaimer
+The base project and assets were provided by the professor. I implemented the algorithms that drive the agents: A*, Horizon Search and Q-Learning.
